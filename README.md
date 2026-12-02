@@ -24,22 +24,14 @@ Creative developer with over 3 year of experience in web development.. Currently
 If you want, you can contact me by Email:</br> <a href="mailto:federicovillace@gmail.com">federicovillace@gmail.com</a> <br></br>or via Linkedin: </br><a href="https://www.linkedin.com/in/federico-villace/">Federico-Villace</a>
 
 
-#### 📈 &nbsp;Languages & Status 
-<p>
-<img height="170px" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Federico-Villace&exclude_repo=,free-for-dev&layout=compact&langs_count=6&theme=radical">
-  
-  <img height="170px" align="right" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Federico-Villace&sshow_icons=true&theme=radical&count_private=true">
-</p>
 
 #### Carrently working on two projects:
-- Web Solution like cafecito. With NextJS 
-- Web Solution for Tarot with NextJs.
+- AI processes 
+- Web Solution for SINIPSYS.
 
-#### Recently Finished Projects:
-- Mobile App for the municipality of Hurlingham. Winter Park 
-https://appetize.io/app/b_k2bhi7nqqmzvkz3pkk64sw5yre?device=pixel7&osVersion=13.0
-- Mobile App for tourism agencies, the solution counts with chatGPT, Map, and translate, among the main features.
- https://appetize.io/app/b_txufdj7szntqg6crmrzjdcjmkm Link to test 
+#### Proyects in: 
+https://portfolio-20-peach.vercel.app/
+https://www.linkedin.com/in/federico-villace/
  
 
 #### 🛠 &nbsp;Tech Stack
