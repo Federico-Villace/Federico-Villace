@@ -26,12 +26,12 @@ If you want, you can contact me by Email:</br> <a href="mailto:federicovillace@g
 
 
 #### Carrently working on two projects:
-- AI processes 
+- AI processes for Gizmo Animation Studios 
 - Web Solution for SINIPSYS.
 
 #### Proyects in: 
-https://portfolio-20-peach.vercel.app/
-https://www.linkedin.com/in/federico-villace/
+#https://portfolio-20-peach.vercel.app/
+#https://www.linkedin.com/in/federico-villace/
  
 
 #### 🛠 &nbsp;Tech Stack
